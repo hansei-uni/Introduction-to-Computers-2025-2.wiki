@@ -48,8 +48,9 @@ https://www.youtube.com/shorts/C8fzHosx3eI
 * **자율주행 자동차**: 인공지능, 통신, 센서 기술을 융합해 사람의 개입 없이 안전하게 주행하는 자동차입니다.
 * **전기차**: 화석 연료 대신 고전압 배터리의 전기에너지를 전기모터로 공급해 구동하는 무공해 차량입니다.
 
-참고 :
-[인공지능딥러닝.pdf](https://github.com/user-attachments/files/22185422/default.pdf)
+참고 :   
+https://youtu.be/Udkc6rkH_CQ   
+[인공지능딥러닝.pdf](https://github.com/user-attachments/files/22185422/default.pdf) 
 
 ---
 
