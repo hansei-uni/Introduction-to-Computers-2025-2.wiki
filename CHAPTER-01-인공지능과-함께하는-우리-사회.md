@@ -24,8 +24,9 @@ PPT
 * **혼합현실(MR)**: 가상현실과 증강현실의 단점을 보완하여 더욱 진화된 가상 세계를 구현하는 기술입니다.
 * **확장현실(XR)**: 가상현실, 증강현실, 혼합현실 기술을 모두 포함하는 용어로, 가상과 현실을 융합해 경험을 확장하고 몰입감을 제공하는 기술입니다. 메타버스는 XR이 기술적인 요소로 작용하여 만들어진 실제 가상 세계라고 할 수 있습니다.
 
-참고 :
-https://youtu.be/siM4lvOtrDE
+참고 :   
+https://youtu.be/siM4lvOtrDE   
+https://www.youtube.com/shorts/C8fzHosx3eI
 
 [가상현실증강현실.pdf](https://github.com/user-attachments/files/22185407/default.pdf)
 
